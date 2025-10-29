@@ -1,3 +1,118 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-souk",
+      "description": "A bustling traditional marketplace with vibrant colors and crowds.",
+      "imageUrl": "https://images.unsplash.com/photo-1759172940349-354e68541878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYXJrZXRwbGFjZSUyMGJhemFhcnxlbnwwfHx8fDE3NjE2ODc3MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marketplace bazaar"
+    },
+    {
+      "id": "category-textiles",
+      "description": "Colorful woven textiles and carpets.",
+      "imageUrl": "https://images.unsplash.com/photo-1560807454-c23ba0bfa2bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZXh0aWxlcyUyMGNhcnBldHN8ZW58MHx8fHwxNzYxNzMyODY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "textiles carpets"
+    },
+    {
+      "id": "category-ceramics",
+      "description": "Hand-painted ceramic bowls and plates.",
+      "imageUrl": "https://images.unsplash.com/photo-1623682522867-ef176aa9c883?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjZXJhbWljcyUyMHBvdHRlcnl8ZW58MHx8fHwxNzYxNzMyODY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramics pottery"
+    },
+    {
+      "id": "category-leather",
+      "description": "Handmade leather bags and shoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1599108859613-88a1fff8e2e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZWF0aGVyJTIwZ29vZHN8ZW58MHx8fHwxNzYxNjQ1NjQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather goods"
+    },
+    {
+      "id": "category-spices",
+      "description": "A variety of colorful spices in bowls.",
+      "imageUrl": "https://images.unsplash.com/photo-1669154780598-ef833944a9ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcGljZXMlMjBtYXJrZXR8ZW58MHx8fHwxNzYxNjQ1ODU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spices market"
+    },
+    {
+      "id": "category-lanterns",
+      "description": "Intricate metal lanterns casting warm light.",
+      "imageUrl": "https://images.unsplash.com/photo-1670540041664-76d0c4e30b91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYW50ZXJucyUyMGxhbXBzfGVufDB8fHx8MTc2MTczMjg2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lanterns lamps"
+    },
+    {
+      "id": "category-jewelry",
+      "description": "Handcrafted silver and gemstone jewelry.",
+      "imageUrl": "https://images.unsplash.com/photo-1656109801168-699967cf3ba9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqZXdlbHJ5JTIwc2lsdmVyfGVufDB8fHx8MTc2MTczMjg2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jewelry silver"
+    },
+    {
+      "id": "product-1",
+      "description": "A hand-painted ceramic tagine pot.",
+      "imageUrl": "https://images.unsplash.com/photo-1529331700525-2e558dc5ecb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjZXJhbWljJTIwcG90fGVufDB8fHx8MTc2MTY5NTM2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic pot"
+    },
+    {
+      "id": "product-2",
+      "description": "An embroidered leather pouf.",
+      "imageUrl": "https://images.unsplash.com/photo-1677326768050-7d437347ca70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsZWF0aGVyJTIwcG91ZnxlbnwwfHx8fDE3NjE3MzI4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather pouf"
+    },
+    {
+      "id": "product-3",
+      "description": "A set of six Moroccan tea glasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1656870936057-451a9ec969a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWElMjBnbGFzc2VzfGVufDB8fHx8MTc2MTczMjg2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tea glasses"
+    },
+    {
+      "id": "product-4",
+      "description": "An ornate silver-plated serving tray.",
+      "imageUrl": "https://images.unsplash.com/photo-1594394489652-3de0b77c8650?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZXJ2aW5nJTIwdHJheXxlbnwwfHx8fDE3NjE3MzI4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serving tray"
+    },
+    {
+      "id": "product-5",
+      "description": "A traditional Berber wool rug.",
+      "imageUrl": "https://images.unsplash.com/photo-1719859752051-d0654e82ea75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b29sJTIwcnVnfGVufDB8fHx8MTc2MTcwODU0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wool rug"
+    },
+    {
+      "id": "product-6",
+      "description": "A set of argan oil cosmetic products.",
+      "imageUrl": "https://images.unsplash.com/photo-1600428865979-b3c26265fa9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhcmdhbiUyMG9pbHxlbnwwfHx8fDE3NjE2ODE1MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "argan oil"
+    },
+    {
+      "id": "product-7",
+      "description": "A pair of traditional leather babouche slippers.",
+      "imageUrl": "https://images.unsplash.com/photo-1662308074084-8e2d73c353e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGVhdGhlciUyMHNsaXBwZXJzfGVufDB8fHx8MTc2MTY4MTUwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather slippers"
+    },
+    {
+      "id": "product-8",
+      "description": "A mosaic-tiled decorative wall mirror.",
+      "imageUrl": "https://images.unsplash.com/photo-1696759260006-048db815fa3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3NhaWMlMjBtaXJyb3J8ZW58MHx8fHwxNzYxNzMyODY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mosaic mirror"
+    },
+    {
+      "id": "product-9",
+      "description": "A hanging metal lantern with colored glass.",
+      "imageUrl": "https://images.unsplash.com/photo-1759864979718-482711129d4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZXRhbCUyMGxhbnRlcm58ZW58MHx8fHwxNzYxNzMyODY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "metal lantern"
+    },
+    {
+      "id": "product-10",
+      "description": "A collection of exotic spices in small jars.",
+      "imageUrl": "https://images.unsplash.com/photo-1641677371014-5d0691ab5c0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxleG90aWMlMjBzcGljZXN8ZW58MHx8fHwxNzYxNzMyODY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "exotic spices"
+    },
+    {
+      "id": "product-11",
+      "description": "A handcrafted wooden jewelry box.",
+      "imageUrl": "https://images.unsplash.com/photo-1686575131650-e02f84970212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqZXdlbHJ5JTIwYm94fGVufDB8fHx8MTc2MTY4NDkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jewelry box"
+    },
+    {
+      "id": "product-12",
+      "description": "A pure silk scarf with traditional patterns.",
+      "imageUrl": "https://images.unsplash.com/photo-1551028442-ee84b4d3a50a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaWxrJTIwc2NhcmZ8ZW58MHx8fHwxNzYxNjUwOTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk scarf"
+    }
+  ]
 }
